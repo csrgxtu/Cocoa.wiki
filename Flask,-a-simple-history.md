@@ -1,12 +1,12 @@
-有一个开源组织叫做Pocco,开始为了做出一个类似phpBB的BBS系统，期间就开发出了许多出名的工具，如下:
+有一个开源组织叫做Pocoo,开始为了做出一个类似phpBB的BBS系统，期间就开发出了许多出名的工具，如下:
 * Flask
-* Jinja2
+* Jinja
 * Werkzeug
 * Sphinx
 * Pygments
 * etc
 
-如今这个BBS早已经销声匿迹，但时候这些子项目却声名鹊起。
+如今这个BBS早已经销声匿迹，但是这些子项目却声名鹊起。
 
 Pocoo这个组织的主要著名开发者如下：
 ### Georg Brandl
@@ -15,6 +15,25 @@ Georg Brandl is a Python core developer since 2005, and cares for its documentat
 
 ### Armin Ronacher
 Armin Ronacher is a passionate Python, Ruby, PHP, C, C#, Java and JavaScript developer with interest in web development, 3D graphics and Open Source. He is blogging on lucumr.pocoo.org. Follow Armin on twitter: @mitsuhiko
+
 ![Armin Ronacher](http://www.pocoo.org/_images/armin-ronacher.png)
 
 etc ...
+
+如下列表是Armin Ronacher主要的project:
+* Jinja
+* Werkzeug
+* Flask
+* Flask-SQLAlchemy
+* Flask-OpenID
+* Flask-OAuth
+* Flask-Babel
+
+这里要说的Flask微框架就是Armin Ronacher开发出来的。
+
+在2010年快四月的时候，Ronacher决定在Apr 1st的时候开个玩笑，所以他就将做Pocoo过程中的一些组件工具如：Werkeug, Jinja, Simpljson打包进入一个文件，并添加了一些胶水代码，就组装成了一个十分简单的micro-framework -- ** Denied **
+
+
+Reference:
+[Pocoo](http://www.pocoo.org/team/#team)  
+[Flask, Armin Ronacher](http://lucumr.pocoo.org/2010/4/3/april-1st-post-mortem/)  
