@@ -1,0 +1,1 @@
+In Python Web development, you need to know what is Web server and what is Web application, what's the difference?
