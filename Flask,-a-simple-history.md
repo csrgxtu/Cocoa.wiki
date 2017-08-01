@@ -37,6 +37,7 @@ etc ...
 为了使这件事情更加逼真，Ronacher专门为Denied写了一个主站，并且里面提供简单的example。
 ![Denied Official Site](http://ww2.sinaimg.cn/mw690/006faQNTgw1f2gypgqnwej30ml0keadj.jpg)
 
+一个deny的app看起来如下:
 ```Python
 from deny import *
 
@@ -71,6 +72,8 @@ def welcome():
 if __name__ == '__main__':
   run()
 ```
+
+除了上面的，我们项目中使用的sentry，Ronacher也是其中一名开发者。sentry更像一个在线的错误日志统计工具。
 
 Reference:   
 [Pocoo](http://www.pocoo.org/team/#team)  
