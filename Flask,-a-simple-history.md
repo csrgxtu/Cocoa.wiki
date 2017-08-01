@@ -47,10 +47,33 @@ def welcome():
 if __name__ == '__main__':
   run()
 ```
+为了录制一个screencast作为视频demo，Ronacher想请一位具有挪威口音的人来录制，所以他托它的朋友的朋友来录制，结果发现这个人讲的荷兰口音的英语。  
+结果视频被下载了1w+次，website被hit了5w+次，有100+的star。Ronacher事后总结如下：
+* It does not matter how good intended or well written a project is, the bold marketing is king.
+* Small snippets of code on the website are killer.
+* Don't be honest: be bold. Nobody will check your claims anyway
+* There is no such thing as a "bad endorsement".
+
+开发者们对Deny的热情如此高，所以Ronacher决定自己开发Flask,他后来解释说主要有下面两个原因:
+> * 灵活性更高，该框架具有deny没有的东西
+* 可以掌握全局，快速解决问题
+
+因为这种一脉相承的关系，所以Flask的app看起来如下：
+```Python
+from flask import Flask
+
+app = Flask(__name__)
+
+@app.route('/')
+def welcome():
+  return "welcome to flask"
+
+if __name__ == '__main__':
+  run()
+```
 
 Reference:   
 [Pocoo](http://www.pocoo.org/team/#team)  
 [Flask, Armin Ronacher](http://lucumr.pocoo.org/2010/4/3/april-1st-post-mortem/)  
 [Armin Ronacher](https://en.wikipedia.org/wiki/Armin_Ronacher)  
 [april fools joke](http://codingpy.com/article/april-fools-joke-became-flask/)  
-
