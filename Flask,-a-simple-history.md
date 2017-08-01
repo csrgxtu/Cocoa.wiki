@@ -31,9 +31,12 @@ etc ...
 
 这里要说的Flask微框架就是Armin Ronacher开发出来的。
 
-在2010年快四月的时候，Ronacher决定在Apr 1st的时候开个玩笑，所以他就将做Pocoo过程中的一些组件工具如：Werkeug, Jinja, Simpljson打包进入一个文件，并添加了一些胶水代码，就组装成了一个十分简单的micro-framework -- ** Denied **
+在2010年快四月的时候，Ronacher决定在Apr 1st的时候开个玩笑，所以他就将做Pocoo过程中的一些组件工具如：Werkeug, Jinja, Simpljson打包进入一个文件，并添加了一些胶水代码，就组装成了一个十分简单的micro-framework -- **Denied**
+![Denied Framework](https://lh3.googleusercontent.com/-x3bL6Yq5zDM/WX_612x8FoI/AAAAAAAACS8/YdYWFuubLqoL3FwfEeoXEyEw9_IdSh21ACL0BGAYYCw/h827/2017-07-31.png)
 
 
-Reference:
+Reference:   
 [Pocoo](http://www.pocoo.org/team/#team)  
 [Flask, Armin Ronacher](http://lucumr.pocoo.org/2010/4/3/april-1st-post-mortem/)  
+[Armin Ronacher](https://en.wikipedia.org/wiki/Armin_Ronacher)  
+
