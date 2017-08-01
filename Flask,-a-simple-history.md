@@ -37,6 +37,16 @@ etc ...
 为了使这件事情更加逼真，Ronacher专门为Denied写了一个主站，并且里面提供简单的example。
 ![Denied Official Site](http://ww2.sinaimg.cn/mw690/006faQNTgw1f2gypgqnwej30ml0keadj.jpg)
 
+```Python
+from deny import *
+
+@route('/')
+def welcome():
+  return "welcome to deny"
+
+if __name__ == '__main__':
+  run()
+```
 
 Reference:   
 [Pocoo](http://www.pocoo.org/team/#team)  
