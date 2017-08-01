@@ -34,9 +34,13 @@ etc ...
 在2010年快四月的时候，Ronacher决定在Apr 1st的时候开个玩笑，所以他就将做Pocoo过程中的一些组件工具如：Werkeug, Jinja, Simpljson打包进入一个文件，并添加了一些胶水代码，就组装成了一个十分简单的micro-framework -- **Denied**
 ![Denied Framework](https://lh3.googleusercontent.com/-x3bL6Yq5zDM/WX_612x8FoI/AAAAAAAACS8/YdYWFuubLqoL3FwfEeoXEyEw9_IdSh21ACL0BGAYYCw/h827/2017-07-31.png)
 
+为了使这件事情更加逼真，Ronacher专门为Denied写了一个主站，并且里面提供简单的example。
+![Denied Official Site](http://ww2.sinaimg.cn/mw690/006faQNTgw1f2gypgqnwej30ml0keadj.jpg)
+
 
 Reference:   
 [Pocoo](http://www.pocoo.org/team/#team)  
 [Flask, Armin Ronacher](http://lucumr.pocoo.org/2010/4/3/april-1st-post-mortem/)  
 [Armin Ronacher](https://en.wikipedia.org/wiki/Armin_Ronacher)  
+[april fools joke](http://codingpy.com/article/april-fools-joke-became-flask/)  
 
