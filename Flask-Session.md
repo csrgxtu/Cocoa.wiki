@@ -138,3 +138,69 @@ archer logged out
     "headers": {}
 }
 ```
+The upper is a demonstration of the session usage in Flask.
+
+### session data model
+for each request context, there is a session global variable, as the following code snippet shows:
+```Python
+# context locals, flask line 662
+_request_ctx_stack = LocalStack()
+session = LocalProxy(lambda: _request_ctx_stack.top.session)
+```
+this session gloable variable only works in the current request thread, i.e, it also is a thread local data.
+
+so if you do following in your web application, then you can manage session directly in your code.
+```Python
+from flask import session
+
+# set session
+session['user_info'] = {}
+
+# remove session
+session.pop('user_info')
+```
+
+### process flow
+when a client request */user_info* api, it first comes to Werkzeug WSGI compatible web server. web server will prepare environ and start_response and call the Flask app.__call__, then goes to app.wsgi_app, in wsgi_app, do the following thing:
+* prepare request context
+* find the view function according to the request url
+* execute the view function and prepare response
+* use start_response return the results to the web server and then to the client
+
+```python
+def wsgi_app(environ, start_response):
+  with RequestContext(environ):
+    rv = dispatch_request()
+    response = make_response(rv)
+    response = process_response(response)
+    return response(environ, start_response)
+```
+
+##### load session data from request
+when wsgi_app prepare the request context, it will open the session in the request, i.e load the session data in the request header:
+```Python
+class RequestContext(object):
+  def __init__(self, app, environ):
+    self.session = app.open_session(self.request)
+    ...
+
+def open_session(self, request):
+  key = self.secret_key
+  if key is not None:
+    return SecureCookie.load_cookie(request, self.session_cookie_name, secret_key)
+```
+with the upper code, now RequestContext have a session data loaded from request header.
+
+##### set session data into the response
+when view function executed, now need to assemble the response, in wsgi, flask will invoke process_response, and process_response will set the response header with Set-Cookie.
+```Python
+def process_response(self, response):
+  session = _request_ctx_stack.top.session
+  if session is not None:
+      self.save_session(session, response)
+  return response
+
+def save_session(self, session, response):
+    if session is not None:
+        session.save_cookie(response, self.session_cookie_name)
+```
