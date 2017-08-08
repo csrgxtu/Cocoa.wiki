@@ -23,6 +23,14 @@ class _RequestContext(object):
     def __exit__(self, exc_type, exc_value, tb):
         if tb is None or not self.app.debug:
             _request_ctx_stack.pop()
+
+request = LocalProxy(lambda: _request_ctx_stack.top.request)
+```
+
+```python
+from flask import request
+
+request.args.get('username')
 ```
 so, when create a new request context, first, push it into stack, then set the variables. when request finished, will pop it.
 
