@@ -204,3 +204,16 @@ def save_session(self, session, response):
     if session is not None:
         session.save_cookie(response, self.session_cookie_name)
 ```
+
+### the overall flow
+* browser send request with session in it as Cookies
+* web server receives the request, and invoke the callable object of web application
+* start running of the web application, wsgi_app
+* prepare the request context first
+  * load session data from request Cookies into request context
+* find the view function according to the requested url in url map
+* execute the view function with the arguments
+* prepare the response with the execute results
+* set the session data with HTTP Set-Cookie
+* return it to web server
+* return it to browser
